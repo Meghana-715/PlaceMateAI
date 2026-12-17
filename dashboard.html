@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard | PlaceMate AI</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f5ff;
+    color: #29234d;
+}
+
+header {
+    background: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+.logo {
+    color: #5946cf;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+header a {
+    text-decoration: none;
+    color: #5946cf;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #5946cf, #8878ed);
+    color: white;
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #eeeaff;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #392b7a0c;
+}
+
+.card h3 {
+    font-size: 15px;
+    color: #77718e;
+    margin-bottom: 12px;
+}
+
+.number {
+    color: #5946cf;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.progress-card {
+    margin-bottom: 15px;
+}
+
+.progress-title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.progress {
+    height: 10px;
+    background: #eceafa;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    background: #7966e8;
+    border-radius: 20px;
+}
+
+.recommendations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.task {
+    background: white;
+    padding: 23px;
+    border-radius: 15px;
+}
+
+.task h3 {
+    margin-bottom: 10px;
+    color: #5946cf;
+}
+
+.task p {
+    color: #77718e;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+button {
+    background: #5946cf;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #4131a7;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #77718e;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎯 PlaceMate AI</div>
+    <a href="index.html">← Back to Home</a>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h1>Welcome to Your Dashboard! 👋</h1>
+        <p>Your placement preparation journey starts here. Keep learning and improving!</p>
+    </section>
+
+    <h2>📊 Your Overview</h2>
+
+    <section class="stats">
+        <div class="card">
+            <h3>Subjects Learning</h3>
+            <div class="number">06</div>
+        </div>
+
+        <div class="card">
+            <h3>Lessons Completed</h3>
+            <div class="number">12</div>
+        </div>
+
+        <div class="card">
+            <h3>Practice Tests</h3>
+            <div class="number">08</div>
+        </div>
+
+        <div class="card">
+            <h3>Learning Progress</h3>
+            <div class="number">65%</div>
+        </div>
+    </section>
+
+    <h2>📚 Subject-wise Progress</h2>
+
+    <section class="card progress-card">
+        <div class="progress-title">
+            <span>Programming</span><span>75%</span>
+        </div>
+        <div class="progress"><div class="bar" style="width:75%"></div></div>
+    </section>
+
+    <section class="card progress-card">
+        <div class="progress-title">
+            <span>Data Structures & Algorithms</span><span>40%</span>
+        </div>
+        <div class="progress"><div class="bar" style="width:40%"></div></div>
+    </section>
+
+    <section class="card progress-card">
+        <div class="progress-title">
+            <span>Aptitude</span><span>80%</span>
+        </div>
+        <div class="progress"><div class="bar" style="width:80%"></div></div>
+    </section>
+
+    <section class="card progress-card">
+        <div class="progress-title">
+            <span>DBMS</span><span>55%</span>
+        </div>
+        <div class="progress"><div class="bar" style="width:55%"></div></div>
+    </section>
+
+    <h2 style="margin-top:35px;">🎯 Recommended for You</h2>
+
+    <section class="recommendations">
+
+        <div class="task">
+            <h3>Practice DSA</h3>
+            <p>Start with arrays and strings to strengthen your programming skills.</p>
+            <button onclick="showMessage('DSA Practice')">Start Learning</button>
+        </div>
+
+        <div class="task">
+            <h3>Improve Aptitude</h3>
+            <p>Practise quantitative aptitude and logical reasoning questions.</p>
+            <button onclick="showMessage('Aptitude Practice')">Start Learning</button>
+        </div>
+
+        <div class="task">
+            <h3>Take Assessment</h3>
+            <p>Test your current placement preparation knowledge.</p>
+            <button onclick="showMessage('Assessment')">Start Test</button>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 PlaceMate AI | Learn. Practice. Improve.
+</footer>
+
+<script>
+function showMessage(feature) {
+    alert(feature + " module is coming soon!");
+}
+</script>
+
+</body>
+</html>
